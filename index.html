@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Image Gallery</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <h1>Indian Mythological Image Gallery</h1>
+   <div class="buttons">
+    <button onclick="filterSelection('all')">All</button>
+    <button onclick="filterSelection('gods')">Gods</button>
+    <button onclick="filterSelection('goddesses')">Goddesses</button>
+    <button onclick="filterSelection('mythical-creatures')">Mythical Creatures</button>
+   </div>
+   <div class="gallery">
+    <div class="image gods">
+        <img src="images/brahma.jpg" alt="Brahma" onclick="openLightbox(0)">
+        <p>Lord Brahma</p>
+    </div>
+    <div class="image goddesses">
+        <img src="images/saraswaati.jpg" alt="Saraswathi" onclick="openLightbox(1)">
+        <p>Goddess Saraswathi</p>
+    </div>
+    <div class="image gods">
+        <img src="images/vishnu.jpg" alt="Vishnu" onclick="openLightbox(2)">
+        <p>Lord Vishnu</p>
+    </div>
+    <div class="image goddesses">
+        <img src="images/lakshmi.jpg" alt="Lakshmi" onclick="openLightbox(3)">
+        <p>Goddess Lakshmi</p>
+    </div>
+    <div class="image gods">
+        <img src="images/shiva.jpg" alt="Shiva" onclick="openLightbox(4)">
+        <p>Lord Shiva</p>
+    </div>
+    <div class="image goddesses">
+        <img src="images/durga.jpg" alt="Durga" onclick="openLightbox(5)">
+        <p>Goddess Durga</p>
+    </div>
+    <div class="image gods">
+        <img src="images/gnesh.jpg" alt="Ganesha" onclick="openLightbox(6)">
+        <p>Lord Ganesha</p>
+    </div>
+    <div class="image gods">
+        <img src="images/karthikeya.jpg" alt="Karthikeya" onclick="openLightbox(7)">
+        <p>Lord Kartikeya</p>
+    </div>
+    <div class="image gods">
+        <img src="images/hanuman.jpg" alt="Hanuman" onclick="openLightbox(8)">
+        <p>Lord Hanuman</p>
+    </div>
+    <div class="image mythical-creatures">
+        <img src="images/garuda.jpg" alt="Garuda" onclick="openLightbox(9)">
+        <p>Lord Garuda</p>
+    </div>
+    <div class="image mythical-creatures">
+        <img src="images/naga.jpg" alt="Naga" onclick="openLightbox(10)">
+        <p>Lord Naga</p>
+    </div>
+    <div class="image mythical-creatures">
+        <img src="images/nandi.jpg" alt="Nandi" onclick="openLightbox(11)">
+        <p>Lord Nandi</p>
+    </div>
+  </div>
+  <div id="lightbox" class="lightbox">
+    <span class="close" onclick="closeLightbox()">&times;</span>
+    <button class="prev" onclick="changeImage(-1)"> <<< </button>
+    <div class="content">
+        <img id="lightbox-img">
+        <h2 id="god-name"></h2>
+        <p id="god-description"></p>
+    </div>
+    <button class="next" onclick="changeImage(1)"> >>> </button>
+  </div>
+  <footer>
+    Developed using HTML, CSS & JavaScript | CodeAlpha Internship Task 1
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
